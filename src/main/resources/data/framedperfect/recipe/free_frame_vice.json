@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:item_frame"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "framedperfect:free_frame"
+  }
+}
